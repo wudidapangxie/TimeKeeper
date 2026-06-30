@@ -1,4 +1,30 @@
+# 依赖目录
 node_modules
+
+# 构建产物
 dist
+
+# 系统文件
 .DS_Store
+Thumbs.db
 *.local
+
+# 截图图片（不需要上传）
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# 不需要的文档
+PROJECT_DOCS.md
+PROJECT_SUMMARY.md
+Session*.txt
+*参赛文档*.md
+*开发进度总结*.md
+
+# TRAE 相关（本地工具）
+.trae/skills/
+.trae/rules/
+
+# 测试文件
+src/test/
