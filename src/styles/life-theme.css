@@ -1,0 +1,87 @@
+/* 生活板块主题样式 - Apple 风格配色 */
+
+/* ===== 生活板块日间模式 ===== */
+.life-theme {
+  /* 页面背景：#faf8f5 */
+  --bg-color: #faf8f5;
+  /* 主文字：#4a3728 */
+  --text-primary: #4a3728;
+  /* 卡片背景：#fdf6ec */
+  --card-bg: #fdf6ec;
+  /* 边框颜色：#e8ddd3 */
+  --border-color: #e8ddd3;
+  /* 强调色：#ff9500 */
+  --primary-color: #ff9500;
+  --accent-color: #ff9500;
+  /* 次要文字：#a08260 */
+  --text-secondary: #a08260;
+  --text-hint: #a08260;
+  /* 支出颜色：#ff3b30 */
+  --expense-color: #ff3b30;
+  /* 收入颜色：#34c759 */
+  --income-color: #34c759;
+  /* 开关关闭状态 */
+  --toggle-off-color: #e8ddd3;
+  
+  /* 阴影规范 - 日间模式 */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.12);
+  
+  /* 标签相关 */
+  --tag-border: #e8ddd3;
+  --tag-text: #5c4033;
+  --tag-bg: #fff5eb;
+  --tag-active-bg: #ff9500;
+  --tag-active-text: #ffffff;
+  --tag-active-border: #ff9500;
+  
+  /* 输入框相关 */
+  --input-bg: #ffffff;
+  --input-border: #e8ddd3;
+  
+  /* 设置项分隔线 */
+  --divider-color: #f0f0f0;
+}
+
+/* ===== 生活板块深色模式 ===== */
+[data-theme="dark"] .life-theme {
+  /* 页面背景：#1c1816 */
+  --bg-color: #1c1816;
+  /* 主文字：#FAF0E6 暖白色 */
+  --text-primary: #FAF0E6;
+  /* 卡片背景：#2a2220 */
+  --card-bg: #2a2220;
+  /* 边框颜色：#3d2e24 */
+  --border-color: #3d2e24;
+  /* 强调色（暖棕色，与日间一致）：#a08260 */
+  --primary-color: #a08260;
+  --accent-color: #a08260;
+  /* 次要文字：#a08260 */
+  --text-secondary: #a08260;
+  --text-hint: #a08260;
+  /* 支出颜色（柔和红，低饱和度）：#ef4444 */
+  --expense-color: #ef4444;
+  /* 收入颜色（柔和绿，低饱和度）：#22c55e */
+  --income-color: #22c55e;
+  /* 开关关闭状态 */
+  --toggle-off-color: #3d2e24;
+  
+  /* 阴影 - 夜间模式 */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.6);
+  
+  /* 标签相关 */
+  --tag-border: #5c4a42;
+  --tag-text: #c4a882;
+  --tag-bg: #3d2b26;
+  --tag-active-bg: #a08260;
+  --tag-active-text: #ffffff;
+  --tag-active-border: #a08260;
+  
+  /* 输入框相关 */
+  --input-bg: #2a2220;
+  --input-border: #5c4a42;
+  
+  /* 设置项分隔线 */
+  --divider-color: #2c2c2e;
+}

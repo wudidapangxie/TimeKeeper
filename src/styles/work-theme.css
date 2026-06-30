@@ -1,0 +1,104 @@
+/* 工作板块主题样式 - Apple 风格配色 */
+
+/* ===== 工作板块日间模式 ===== */
+.work-theme {
+  /* 页面背景：#ffffff */
+  --bg-color: #ffffff;
+  /* 主文字：#1c1c1e */
+  --text-primary: #1c1c1e;
+  /* 卡片背景：#f8f9fa */
+  --card-bg: #f8f9fa;
+  /* 边框颜色：#e5e5e7 */
+  --border-color: #e5e5e7;
+  /* 强调色：#007aff */
+  --primary-color: #007aff;
+  --accent-color: #007aff;
+  /* 次要文字：#8e8e93 */
+  --text-secondary: #8e8e93;
+  --text-hint: #8e8e93;
+  /* 开关关闭状态：#e5e5e7 */
+  --toggle-off-color: #e5e5e7;
+  
+  /* 阴影规范 - 日间模式 */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.12);
+  
+  /* 标签相关 */
+  --tag-border: #d1d1d6;
+  --tag-text: #3c3c43;
+  --tag-bg: #f2f2f7;
+  --tag-active-bg: #007aff;
+  --tag-active-text: #ffffff;
+  --tag-active-border: #007aff;
+  
+  /* 输入框相关 */
+  --input-bg: #ffffff;
+  --input-border: #d1d1d6;
+  
+  /* 设置项分隔线 */
+  --divider-color: #f0f0f0;
+}
+
+/* ===== 工作板块深色模式 ===== */
+[data-theme="dark"] .work-theme {
+  /* 页面背景：#000000 */
+  --bg-color: #000000;
+  /* 主文字：#E0E0E0 浅灰白 */
+  --text-primary: #E0E0E0;
+  /* 卡片背景：#1c1c1e */
+  --card-bg: #1c1c1e;
+  /* 边框颜色：#38383a */
+  --border-color: #38383a;
+  /* 强调色（柔和靛蓝，低饱和度）：#6366f1 */
+  --primary-color: #6366f1;
+  --accent-color: #6366f1;
+  /* 次要文字：#8e8e93 */
+  --text-secondary: #8e8e93;
+  --text-hint: #8e8e93;
+  /* 开关关闭状态：#38383a */
+  --toggle-off-color: #38383a;
+  
+  /* 阴影 - 夜间模式 */
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.6);
+  
+  /* 标签相关 */
+  --tag-border: #48484a;
+  --tag-text: #ebebf5;
+  --tag-bg: #2c2c2e;
+  --tag-active-bg: #6366f1;
+  --tag-active-text: #ffffff;
+  --tag-active-border: #6366f1;
+  
+  /* 输入框相关 */
+  --input-bg: #1c1c1e;
+  --input-border: #48484a;
+  
+  /* 设置项分隔线 */
+  --divider-color: #2c2c2e;
+}
+
+/* ===== 工作板块深色模式（无 life-theme 类时） ===== */
+/* 仅 [data-theme="dark"] 但没有 .life-theme 或 .work-theme 的情况 */
+[data-theme="dark"]:not(.life-theme):not(.work-theme) {
+  --bg-color: #000000;
+  --card-bg: #1c1c1e;
+  --text-primary: #E0E0E0;
+  --text-secondary: #8e8e93;
+  --text-hint: #8e8e93;
+  --border-color: #38383a;
+  --primary-color: #6366f1;
+  --accent-color: #6366f1;
+  --toggle-off-color: #38383a;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.6);
+  --tag-border: #48484a;
+  --tag-text: #ebebf5;
+  --tag-bg: #2c2c2e;
+  --tag-active-bg: #6366f1;
+  --tag-active-text: #ffffff;
+  --tag-active-border: #6366f1;
+  --input-bg: #1c1c1e;
+  --input-border: #48484a;
+  --divider-color: #2c2c2e;
+}
